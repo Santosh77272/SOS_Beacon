@@ -1,0 +1,22 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+
+# Local env with secrets — never commit these
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# Dependencies
+**/node_modules/
+
+# Build output
+**/dist/
+**/out/
+
+# Logs
+*.log
